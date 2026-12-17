@@ -23,3 +23,9 @@ Cover → Decorative page → Certificate → Acknowledgement → Index → Intr
 
 ## Note
 The observation tables contain **realistic sample readings** (kept internally consistent: K ≈ 0.90). Replace them with your actual lab readings if you perform the experiment; the conclusion stays the same.
+
+## Compact version (10 sides = 5 punch sheets, both sides)
+
+- `compact/COMPACT_MANUSCRIPT_10_SIDES.md` — the shortened manuscript (sides 1–4 are printed pages; sides 5–10 are written by hand)
+- `compact/Compact_Manuscript_10_Sides_PRINT.pdf` — the 4 pages to print (Cover, Decorative title, Certificate, Acknowledgement)
+- `build_compact_pdf.py` — rebuilds the 4-page print PDF
