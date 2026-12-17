@@ -24,8 +24,25 @@ Cover → Decorative page → Certificate → Acknowledgement → Index → Intr
 ## Note
 The observation tables contain **realistic sample readings** (kept internally consistent: K ≈ 0.90). Replace them with your actual lab readings if you perform the experiment; the conclusion stays the same.
 
-## Compact version (10 sides = 5 punch sheets, both sides)
+## Short version — 10 punch sheets (one-side ruled, blank side for printouts)
 
-- `compact/COMPACT_MANUSCRIPT_10_SIDES.md` — the shortened manuscript (sides 1–4 are printed pages; sides 5–10 are written by hand)
-- `compact/Compact_Manuscript_10_Sides_PRINT.pdf` — the 4 pages to print (Cover, Decorative title, Certificate, Acknowledgement)
-- `build_compact_pdf.py` — rebuilds the 4-page print PDF
+- `short/SHORT_PROJECT_10_SHEETS.md` — sheet map + what to write on each ruled side
+- `short/Short_Project_PRINT_PAGES.pdf` — **7 pages to PRINT and paste on the blank sides**
+  (cover, "Physics Project" title, certificate, acknowledgement, circuit diagram, graphs, flowchart)
+- `short/Short_Project_HANDWRITE_SIDES.pdf` — the 10 ruled-side pages to copy by hand (reading reference)
+- `build_short_pdf.py` — rebuilds both PDFs
+
+### Sheet map (10 punch sheets, both sides used)
+
+| Sheet | Blank side (front) -> PRINT & PASTE | Ruled side (back) -> WRITE BY HAND |
+|:---:|---|---|
+| 1 | Cover page | Index |
+| 2 | "Physics Project" title page | Page 1 — Introduction and Aim |
+| 3 | Certificate | Page 2 — Apparatus Required and Theory |
+| 4 | Acknowledgement | Page 3 — Theory (continued) |
+| 5 | Circuit diagram (fig1) | Page 4 — Objective and Procedure (Part A) |
+| 6 | Graphs (fig2) | Page 5 — Procedure (Part B) |
+| 7 | Flowchart conclusion (fig3) | Page 6 — Observations (Table 1) |
+| 8 | *(blank spare)* | Page 7 — Observations (Table 2) and Calculation |
+| 9 | *(blank spare)* | Page 8 — Result and Inference |
+| 10 | *(blank spare)* | Page 9 — Precautions, Sources of Error and Bibliography |
