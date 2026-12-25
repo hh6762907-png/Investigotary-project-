@@ -76,3 +76,23 @@ one ruled side fits ~20 lines (big letters, ~55 characters/line). The earlier
 | 8 | Graphs (Fig. 2) | Page 7 — Calculations and Graphs |
 | 9 | *(leave blank)* | Page 8 — Result, Inference and Conclusion |
 | 10 | Flowchart conclusion (Fig. 3) | Page 9 — Precautions, Sources of Error, Bibliography |
+
+## FINAL structure — 14 punch sheets (corrected as per student)
+
+- **Ruled side = handwriting only** (certificate, acknowledgement, index, bibliography
+  included — all written by hand). 14 ruled sides total.
+- **Blank side = diagrams only** (draw/paste). Circuit diagram on Sheet 10 blank side,
+  graphs on Sheet 11 blank side, flowchart on Sheet 13 blank side. All other blank
+  sides stay blank. NO cover/title/certificate/acknowledgement on blank sides.
+- **Cover page + "Physics Project" title page = printed separately** (not handwritten),
+  kept at the front of the file before Sheet 1.
+
+Files in `final14/`:
+- `Final14_HANDWRITE_SIDES.pdf` — 14 ruled-side pages, exact lines to write (max 21 lines/side)
+- `Final14_DIAGRAMS_TO_PASTE.pdf` — 3 diagram pages for blank sides of Sheets 10, 11, 13
+- `Final14_COVER_TITLE_PRINT.pdf` — cover + title page to print separately
+- `FINAL14_FOR_MY_WRITING.md` — text + sheet map
+- `my_page1_written.jpg` — student's already-written Introduction page (use as Sheet 4, do not rewrite)
+- Builder: `build_final14_pdf.py`
+
+**This supersedes the `optimized/` and `short/` sheet maps.** Do not use their handwriting PDFs.
