@@ -46,3 +46,33 @@ The observation tables contain **realistic sample readings** (kept internally co
 | 8 | *(blank spare)* | Page 7 — Observations (Table 2) and Calculation |
 | 9 | *(blank spare)* | Page 8 — Result and Inference |
 | 10 | *(blank spare)* | Page 9 — Precautions, Sources of Error and Bibliography |
+
+## ⭐ Optimized for the student's own handwriting (USE THIS ONE)
+
+Measured from the student's written Page 1 photo (`optimized/my_page1_written.jpg`):
+one ruled side fits ~20 lines (big letters, ~55 characters/line). The earlier
+`short/` handwriting pages had up to 337 words per page and would overflow —
+**do not use `short/Short_Project_HANDWRITE_SIDES.pdf` for copying.**
+
+- `optimized/Optimized_HANDWRITE_SIDES.pdf` — 10 ruled-side pages drawn like the real
+  punch sheet, each already broken into the exact lines to write (max 21 lines/side).
+  Page 1 in it is a replica of the already-written page — **do not rewrite it**.
+- `optimized/Optimized_PRINT_PAGES.pdf` — 7 pages to print & paste on blank sides
+  (cover, title, certificate, acknowledgement, circuit, graphs, flowchart).
+- `optimized/OPTIMIZED_FOR_MY_WRITING.md` — same content as text + sheet map + Page 1 correction.
+- `build_optimized_pdf.py` — rebuilds the optimized files.
+
+### Optimized sheet map (10 punch sheets)
+
+| Sheet | Blank side (front) -> PRINT & PASTE | Ruled side (back) -> WRITE BY HAND |
+|:---:|---|---|
+| 1 | Cover page | Index |
+| 2 | "Physics Project" title page | Page 1 — Introduction (already written) |
+| 3 | Certificate | Page 2 — Aim and Apparatus Required |
+| 4 | Acknowledgement | Page 3 — Theory |
+| 5 | *(leave blank)* | Page 4 — Practical Analysis |
+| 6 | Circuit diagram (Fig. 1) | Page 5 — Procedure |
+| 7 | *(leave blank)* | Page 6 — Observations (Tables 1 & 2) |
+| 8 | Graphs (Fig. 2) | Page 7 — Calculations and Graphs |
+| 9 | *(leave blank)* | Page 8 — Result, Inference and Conclusion |
+| 10 | Flowchart conclusion (Fig. 3) | Page 9 — Precautions, Sources of Error, Bibliography |
