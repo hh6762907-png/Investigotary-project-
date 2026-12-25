@@ -96,3 +96,11 @@ Files in `final14/`:
 - Builder: `build_final14_pdf.py`
 
 **This supersedes the `optimized/` and `short/` sheet maps.** Do not use their handwriting PDFs.
+
+## Complete merged PDF (Cover to Bibliography, file order)
+
+- `final14/Complete_Project_Cover_to_Bibliography.pdf` — ONE 19-page PDF merging the
+  cover/title print pages, 14 handwriting sides and 3 diagram pages in exact file order
+  (diagrams sit between Procedure→Observations, Observations→Calculations, and
+  Result→Precautions, i.e. on blank sides of Sheets 10, 11 and 13), with bookmarks.
+- Builder: `build_merged_pdf.py`
